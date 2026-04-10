@@ -942,7 +942,7 @@ a {
     flex: 1;
 }
 
-.faq-icon {
+.faq-item .faq-icon {
     transition: 0.3s;
     font-size: 11px;
     width: 20px;
